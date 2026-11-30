@@ -36,7 +36,3 @@ An AI-powered multi-disease screening application built with Machine Learning to
    Open the Jupyter Notebook (`.ipynb`) or run the main Python script (`.py`) inside the respective folder.
 
 ---
-
-## 👤 Author
-* **GitHub:** [@Sreesha1707](https://github.com)
-*
